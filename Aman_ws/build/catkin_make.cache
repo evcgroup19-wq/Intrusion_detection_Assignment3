@@ -1,0 +1,2 @@
+ML_app:camera:motor:sensors
+-DCATKIN_DEVEL_PREFIX=/home/jetbot/Aman_ENV/EVC/Aman_ws/devel -DCMAKE_INSTALL_PREFIX=/home/jetbot/Aman_ENV/EVC/Aman_ws/install -G Unix Makefiles

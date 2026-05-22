@@ -1,0 +1,34 @@
+<launch>
+    <!-- ==================================================================== -->
+    <!-- 1. CAMERA PIPELINE                                                   -->
+    <!-- ==================================================================== -->
+
+    <!-- Launch the base camera node -->
+    <include file="$(find camera)/launch/camera.launch" />
+
+    <!-- Launch the undistort camera node to process the raw image feed -->
+    <include file="$(find camera)/launch/undistort_camera.launch" />
+
+    <!-- ==================================================================== -->
+    <!-- 4. Sensors                                                           -->
+    <!-- ==================================================================== -->
+    <include file="$(find sensors)/launch/sensors.launch" />
+
+    <!-- ==================================================================== -->
+    <!-- 2. ACTUATORS & CONTROL                                               -->
+    <!-- ==================================================================== -->
+
+    <!-- Include Motor Control Launch -->
+    <include file="$(find motor)/launch/Motor_control.launch" />
+
+
+    <!-- ==================================================================== -->
+    <!-- 3. MACHINE LEARNING APPLICATION                                      -->
+    <!-- ==================================================================== -->
+
+    <!-- Launch the main ML application script  -->
+    <include file="$(find ML_app)/launch/ML_app.launch" />
+
+    
+
+</launch>
